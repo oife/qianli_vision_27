@@ -1,0 +1,3 @@
+/home/oife/rm_2027/cy/build/CMakeFiles/DTEST.dir
+/home/oife/rm_2027/cy/build/CMakeFiles/edit_cache.dir
+/home/oife/rm_2027/cy/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,15 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "clang22-ninja",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build",
+            "cacheVariables": {
+                "CMAKE_C_COMPILER": "/usr/bin/clang-22",
+                "CMAKE_CXX_COMPILER": "/usr/bin/clang++-22",
+                "CMAKE_BUILD_TYPE": "Debug"
+            }
+        }
+    ]
+}

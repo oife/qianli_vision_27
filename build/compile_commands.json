@@ -1,0 +1,22 @@
+[
+{
+  "directory": "/home/oife/rm_2027/cy/build",
+  "command": "/usr/bin/clang++-22 -I/home/oife/rm_2027/cy/src -isystem /usr/local/include/opencv4 -g -std=c++2b -o CMakeFiles/DTEST.dir/test/detectorTest.cpp.o -c /home/oife/rm_2027/cy/test/detectorTest.cpp",
+  "file": "/home/oife/rm_2027/cy/test/detectorTest.cpp"
+},
+{
+  "directory": "/home/oife/rm_2027/cy/build",
+  "command": "/usr/bin/clang++-22 -I/home/oife/rm_2027/cy/src -isystem /usr/local/include/opencv4 -g -std=c++2b -o CMakeFiles/DTEST.dir/src/buff_module/detector.cpp.o -c /home/oife/rm_2027/cy/src/buff_module/detector.cpp",
+  "file": "/home/oife/rm_2027/cy/src/buff_module/detector.cpp"
+},
+{
+  "directory": "/home/oife/rm_2027/cy/build",
+  "command": "/usr/bin/clang++-22 -I/home/oife/rm_2027/cy/src -isystem /usr/local/include/opencv4 -g -std=c++2b -o CMakeFiles/DTEST.dir/src/utility/imageProcess.cpp.o -c /home/oife/rm_2027/cy/src/utility/imageProcess.cpp",
+  "file": "/home/oife/rm_2027/cy/src/utility/imageProcess.cpp"
+},
+{
+  "directory": "/home/oife/rm_2027/cy/build",
+  "command": "/usr/bin/clang++-22 -I/home/oife/rm_2027/cy/src -isystem /usr/local/include/opencv4 -g -std=c++2b -o CMakeFiles/DTEST.dir/src/utility/visulazation.cpp.o -c /home/oife/rm_2027/cy/src/utility/visulazation.cpp",
+  "file": "/home/oife/rm_2027/cy/src/utility/visulazation.cpp"
+}
+]

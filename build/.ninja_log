@@ -1,6 +1,7 @@
 # ninja log v5
-1	2339	1791986780755919900	CMakeFiles/DTEST.dir/src/utility/visulazation.cpp.o	512434b4fce40ab0
-1	2734	1791986781147843159	CMakeFiles/DTEST.dir/src/buff_module/detector.cpp.o	f95a09d4ebcd64b0
-2	2472	1791982437475192984	CMakeFiles/DTEST.dir/src/utility/imageProcess.cpp.o	2f3000cd288845d6
-2202	2399	1791988365498902749	DTEST	82f3056b181fd68e
-1	2202	1791988365292486695	CMakeFiles/DTEST.dir/test/detectorTest.cpp.o	d4f16a7499cd95de
+2	2306	1792914910844075375	CMakeFiles/DTEST.dir/src/utility/visulazation.cpp.o	ec7da8fab3cc6f92
+2	2801	1792914911336033599	CMakeFiles/DTEST.dir/src/buff_module/detector.cpp.o	674d30e3a445736c
+2	2107	1792914910645092264	CMakeFiles/DTEST.dir/src/utility/imageProcess.cpp.o	3cd95923f45651cb
+3911	4304	1792914912843905477	DTEST	7d6db023bb2746bc
+2	2549	1792914911081055256	CMakeFiles/DTEST.dir/test/detectorTest.cpp.o	26bba0b7323a7044
+3	3911	1792914912431940492	CMakeFiles/DTEST.dir/src/utility/benchmark.cpp.o	70ddab3f77b52edf

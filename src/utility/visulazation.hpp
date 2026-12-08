@@ -5,4 +5,5 @@
 
 namespace rune::draw {
 void draw_rune_bullseye(cv::Mat& image, RuneBullseye target);
+void draw_rune_icon(cv::Mat& image, RuneIcon target);
 } // namespace rune::draw

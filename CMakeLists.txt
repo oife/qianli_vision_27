@@ -15,6 +15,7 @@ add_executable(DTEST
     src/buff_module/detector.cpp
     src/utility/imageProcess.cpp
     src/utility/visulazation.cpp
+    src/utility/benchmark.cpp
 )
 
 target_include_directories(DTEST PRIVATE

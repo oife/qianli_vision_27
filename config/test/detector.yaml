@@ -1,5 +1,8 @@
-video: "assets/video/test_video.avi"
+# video: "assets/video/test_video.avi"
 # video: "assets/video/test_video_result.avi"
+# video: assets/video/big_rune_demo.mp4
+# video: "assets/pics/capture_20261025_155632.jpg"
+video: "assets/pics/capture_20261023_133042.jpg"
 
 config:
   color: 2

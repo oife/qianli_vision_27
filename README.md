@@ -1,0 +1,2 @@
+cmakePresets记得自己重新配
+clc为ai上下文
